@@ -2,6 +2,35 @@
 
 Every problem attempted, left open, or skipped. Provenance: **cold** = no help, **nudge** = took a hint, **read** = read the solution first. Corrections are in [ERRATA.md](ERRATA.md).
 
+## hammack
+
+22 done · 0 open · 0 skipped — 22 cold, 0 nudge, 0 read
+
+| problem | date | status | provenance | note |
+|---|---|---|---|---|
+| [1.1](scans/hammack/1.1.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.1](scans/hammack/1.1.1.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.2](scans/hammack/1.1.2.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.3](scans/hammack/1.1.3.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.4](scans/hammack/1.1.4.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.5](scans/hammack/1.1.5.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.6](scans/hammack/1.1.6.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.7](scans/hammack/1.1.7.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.8](scans/hammack/1.1.8.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.9](scans/hammack/1.1.9.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.10](scans/hammack/1.1.10.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.12](scans/hammack/1.1.12.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.13](scans/hammack/1.1.13.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.14](scans/hammack/1.1.14.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.15](scans/hammack/1.1.15.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.16](scans/hammack/1.1.16.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.17](scans/hammack/1.1.17.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.22](scans/hammack/1.1.22.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.28](scans/hammack/1.1.28.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.29](scans/hammack/1.1.29.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.33](scans/hammack/1.1.33.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.35](scans/hammack/1.1.35.pdf) | 2026-12-22 | done | cold |  |
+
 ## tao1
 
 6 done · 0 open · 0 skipped — 6 cold, 0 nudge, 0 read
