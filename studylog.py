@@ -5,6 +5,7 @@ studylog - pull study scans off an Android phone, catalog them, commit them.
   studylog                               ingest new scans from the phone
   studylog skip SOURCE PROBLEM "REASON"  record a skipped problem
                                          (several: "3.1.2, 3.1.3")
+  studylog rename SOURCE OLD NEW         fix a mistyped problem number
   studylog index                         rebuild INDEX.md from log.tsv
 
 Each problem becomes one PDF under scans/<source>/, one row in log.tsv,
@@ -85,6 +86,26 @@ def append_log(rows):
         if new:
             w.writeheader()
         w.writerows(rows)
+
+
+def write_log(rows):
+    """Replace the whole log (only rename needs this; the rest append)."""
+    tmp = LOG.with_name("log.tsv.tmp")
+    with tmp.open("w", newline="") as f:
+        w = csv.DictWriter(f, FIELDS, delimiter="\t")
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, LOG)
+
+
+def scan_path(src, prob):
+    """An unused PDF path for this problem; a redo gets -v2, -v3, ..."""
+    d = REPO / "scans" / slug(src)
+    d.mkdir(parents=True, exist_ok=True)
+    dest, v = d / f"{slug(prob)}.pdf", 2
+    while dest.exists():
+        dest, v = d / f"{slug(prob)}-v{v}.pdf", v + 1
+    return dest
 
 
 def rebuild_index():
@@ -371,11 +392,7 @@ def ingest():
 
     new_rows = []
     for (src, prob), p in problems.items():
-        d = REPO / "scans" / slug(src)
-        d.mkdir(parents=True, exist_ok=True)
-        dest, v = d / f"{slug(prob)}.pdf", 2
-        while dest.exists():                     # a redo never overwrites
-            dest, v = d / f"{slug(prob)}-v{v}.pdf", v + 1
+        dest = scan_path(src, prob)
         pages = p["pages"]
         pages[0].save(dest, save_all=True, append_images=pages[1:],
                       resolution=max(pages[0].size) / 11)
@@ -405,6 +422,30 @@ def skip(source, problem, reason):
     commit(f"skip {source} {', '.join(probs)}")
 
 
+def rename(source, old, new):
+    old, new = old.strip(), new.strip()
+    if not new or new == old:
+        die("the new name must be non-empty and different from the old one")
+    rows = read_log()
+    hits = [r for r in rows if (r["source"], r["problem"]) == (source, old)]
+    if not hits:
+        die(f"no '{source} {old}' in the log")
+    if any((r["source"], r["problem"]) == (source, new) for r in rows):
+        die(f"'{source} {new}' is already in the log; nothing changed")
+    for r in hits:
+        if r["file"] and not (REPO / r["file"]).exists():
+            die(f"{r['file']} is missing; nothing changed")
+    for r in hits:
+        r["problem"] = new
+        if r["file"]:
+            dest = scan_path(source, new)
+            (REPO / r["file"]).rename(dest)
+            r["file"] = str(dest.relative_to(REPO))
+    write_log(rows)
+    rebuild_index()
+    commit(f"rename {source} {old} -> {new}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -413,11 +454,17 @@ def main():
     s.add_argument("source")
     s.add_argument("problem")
     s.add_argument("reason")
+    r = sub.add_parser("rename", help="fix a mistyped problem number")
+    r.add_argument("source")
+    r.add_argument("old")
+    r.add_argument("new")
     sub.add_parser("index", help="rebuild INDEX.md")
     a = ap.parse_args()
     try:
         if a.cmd == "skip":
             skip(a.source, a.problem, a.reason)
+        elif a.cmd == "rename":
+            rename(a.source, a.old, a.new)
         elif a.cmd == "index":
             rebuild_index()
             commit("rebuild index")
