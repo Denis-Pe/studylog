@@ -8,7 +8,6 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 
 | problem | date | status | provenance | note |
 |---|---|---|---|---|
-| [1.1](scans/hammack/1.1.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.1](scans/hammack/1.1.1.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.2](scans/hammack/1.1.2.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.3](scans/hammack/1.1.3.pdf) | 2026-12-22 | done | cold |  |
@@ -19,6 +18,7 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 | [1.1.8](scans/hammack/1.1.8.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.9](scans/hammack/1.1.9.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.10](scans/hammack/1.1.10.pdf) | 2026-12-22 | done | cold |  |
+| [1.1.11](scans/hammack/1.1.11.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.12](scans/hammack/1.1.12.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.13](scans/hammack/1.1.13.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.14](scans/hammack/1.1.14.pdf) | 2026-12-22 | done | cold |  |
