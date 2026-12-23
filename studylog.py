@@ -4,6 +4,7 @@ studylog - pull study scans off an Android phone, catalog them, commit them.
 
   studylog                               ingest new scans from the phone
   studylog skip SOURCE PROBLEM "REASON"  record a skipped problem
+                                         (several: "3.1.2, 3.1.3")
   studylog index                         rebuild INDEX.md from log.tsv
 
 Each problem becomes one PDF under scans/<source>/, one row in log.tsv,
@@ -22,7 +23,7 @@ import sys
 import time
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageChops, ImageFilter, ImageOps
 
 # ---- configuration ---------------------------------------------------------
 PHONE_DIR = "/sdcard/DCIM/Zmathscan"
@@ -30,7 +31,8 @@ PLACEHOLDER = "studylog-keep-album.png"  # never pulled or deleted; see below
 REPO = Path(Path.home() / "dev" / "py" / "studylog")
 CACHE = Path.home() / ".cache" / "studylog"
 MAX_SIDE = 1300        # px on the long side (~160 dpi for a letter page)
-JPEG_QUALITY = 60
+BG_BLUR = 25           # px; blur radius used to estimate the paper background
+INK_THRESHOLD = 45     # how much darker than the background counts as ink (0-255)
 # ---------------------------------------------------------------------------
 
 INBOX = CACHE / "inbox"
@@ -203,10 +205,18 @@ def pages_of(path):
 
 
 def prepare(path):
-    im = ImageOps.exif_transpose(Image.open(path))
-    im = ImageOps.autocontrast(im.convert("L"), cutoff=1)
+    """Photo -> 1-bit black-and-white page.
+
+    Each pixel is compared with a blurred copy of the page (the local paper
+    shade), not with one fixed cutoff, so shadows and uneven light don't turn
+    into black blotches. 1-bit pages are ~10x smaller than grayscale JPEGs.
+    """
+    im = ImageOps.exif_transpose(Image.open(path)).convert("L")
     im.thumbnail((MAX_SIDE, MAX_SIDE))
-    return im
+    bg = im.filter(ImageFilter.GaussianBlur(BG_BLUR))
+    ink = ImageChops.subtract(bg, im)          # >0 where darker than the paper
+    lut = [0 if v > INK_THRESHOLD else 255 for v in range(256)]
+    return ink.point(lut).convert("1", dither=Image.Dither.NONE)
 
 
 class Viewer:
@@ -368,7 +378,7 @@ def ingest():
             dest, v = d / f"{slug(prob)}-v{v}.pdf", v + 1
         pages = p["pages"]
         pages[0].save(dest, save_all=True, append_images=pages[1:],
-                      resolution=max(pages[0].size) / 11, quality=JPEG_QUALITY)
+                      resolution=max(pages[0].size) / 11)
         new_rows.append({"date": p["date"], "source": src, "problem": prob,
                          "status": p["status"], "provenance": p["prov"],
                          "note": p["note"],
@@ -385,11 +395,14 @@ def ingest():
 
 
 def skip(source, problem, reason):
+    probs = [t.strip() for t in problem.split(",") if t.strip()]
+    if not probs:
+        die("no problem given")
     append_log([{"date": dt.date.today().isoformat(), "source": source,
-                 "problem": problem, "status": "skipped", "provenance": "",
-                 "note": reason, "file": ""}])
+                 "problem": prob, "status": "skipped", "provenance": "",
+                 "note": reason, "file": ""} for prob in probs])
     rebuild_index()
-    commit(f"skip {source} {problem}")
+    commit(f"skip {source} {', '.join(probs)}")
 
 
 def main():
