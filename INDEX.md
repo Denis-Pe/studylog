@@ -4,7 +4,7 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 
 ## hammack
 
-24 done · 0 open · 0 skipped — 24 cold, 0 nudge, 0 read
+24 done · 0 open · 14 skipped — 24 cold, 0 nudge, 0 read
 
 | problem | date | status | provenance | note |
 |---|---|---|---|---|
@@ -25,13 +25,27 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 | [1.1.15](scans/hammack/1.1.15.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.16](scans/hammack/1.1.16.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.17](scans/hammack/1.1.17.pdf) | 2026-12-22 | done | cold |  |
+| 1.1.18 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.19 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.20 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.21 | 2026-12-22 | skipped |  | too easy; already covered this material before |
 | [1.1.22](scans/hammack/1.1.22.pdf) | 2026-12-22 | done | cold |  |
+| 1.1.23 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.24 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.25 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.26 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.27 | 2026-12-22 | skipped |  | too easy; already covered this material before |
 | [1.1.28](scans/hammack/1.1.28.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.29](scans/hammack/1.1.29.pdf) | 2026-12-22 | done | cold |  |
+| 1.1.30 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.31 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.32 | 2026-12-22 | skipped |  | too easy; already covered this material before |
 | [1.1.33](scans/hammack/1.1.33.pdf) | 2026-12-22 | done | cold |  |
+| 1.1.34 | 2026-12-22 | skipped |  | too easy; already covered this material before |
 | [1.1.35](scans/hammack/1.1.35.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.36](scans/hammack/1.1.36.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.37](scans/hammack/1.1.37.pdf) | 2026-12-22 | done | cold |  |
+| 1.1.38 | 2026-12-22 | skipped |  | too easy; already covered this material before |
 
 ## tao1
 
