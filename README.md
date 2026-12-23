@@ -3,7 +3,9 @@
 Log of math self-study: every problem attempted, left open, or skipped,
 with scans of my work. Browse it in [INDEX.md](INDEX.md).
 
-Sources: `tao1` = Analysis Volume I by Tao.
+Sources: 
+* `tao1` = Analysis Volume I by Tao.
+* `hammack` = Book of Proof by Richard Hammack 3rd Edition
 
 # How
 
