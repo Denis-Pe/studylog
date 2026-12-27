@@ -4,7 +4,7 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 
 ## hammack
 
-24 done · 0 open · 28 skipped — 24 cold, 0 nudge, 0 read
+26 done · 0 open · 28 skipped — 26 cold, 0 nudge, 0 read
 
 | problem | date | status | provenance | note |
 |---|---|---|---|---|
@@ -60,6 +60,8 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 | 1.1.50 | 2026-12-27 | skipped |  | too easy, been covered before |
 | 1.1.51 | 2026-12-27 | skipped |  | too easy, been covered before |
 | 1.1.52 | 2026-12-27 | skipped |  | too easy, been covered before |
+| [1.2.1](scans/hammack/1.2.1.pdf) | 2026-12-27 | done | cold |  |
+| [1.2.19](scans/hammack/1.2.19.pdf) | 2026-12-27 | done | cold |  |
 
 ## tao1
 
