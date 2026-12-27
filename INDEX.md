@@ -4,7 +4,7 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 
 ## hammack
 
-24 done · 0 open · 14 skipped — 24 cold, 0 nudge, 0 read
+24 done · 0 open · 28 skipped — 24 cold, 0 nudge, 0 read
 
 | problem | date | status | provenance | note |
 |---|---|---|---|---|
@@ -46,6 +46,20 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 | [1.1.36](scans/hammack/1.1.36.pdf) | 2026-12-22 | done | cold |  |
 | [1.1.37](scans/hammack/1.1.37.pdf) | 2026-12-22 | done | cold |  |
 | 1.1.38 | 2026-12-22 | skipped |  | too easy; already covered this material before |
+| 1.1.39 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.40 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.41 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.42 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.43 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.44 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.45 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.46 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.47 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.48 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.49 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.50 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.51 | 2026-12-27 | skipped |  | too easy, been covered before |
+| 1.1.52 | 2026-12-27 | skipped |  | too easy, been covered before |
 
 ## tao1
 
