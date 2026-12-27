@@ -4,7 +4,7 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 
 ## hammack
 
-26 done · 0 open · 28 skipped — 26 cold, 0 nudge, 0 read
+26 done · 0 open · 46 skipped — 26 cold, 0 nudge, 0 read
 
 | problem | date | status | provenance | note |
 |---|---|---|---|---|
@@ -61,7 +61,25 @@ Every problem attempted, left open, or skipped. Provenance: **cold** = no help, 
 | 1.1.51 | 2026-12-27 | skipped |  | too easy, been covered before |
 | 1.1.52 | 2026-12-27 | skipped |  | too easy, been covered before |
 | [1.2.1](scans/hammack/1.2.1.pdf) | 2026-12-27 | done | cold |  |
+| 1.2.2 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.3 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.4 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.5 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.6 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.7 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.8 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.9 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.10 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.11 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.12 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.13 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.14 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.15 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.16 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.17 | 2026-12-27 | skipped |  | too easy, redundant |
+| 1.2.18 | 2026-12-27 | skipped |  | too easy, redundant |
 | [1.2.19](scans/hammack/1.2.19.pdf) | 2026-12-27 | done | cold |  |
+| 1.2.20 | 2026-12-27 | skipped |  | too easy, redundant |
 
 ## tao1
 
